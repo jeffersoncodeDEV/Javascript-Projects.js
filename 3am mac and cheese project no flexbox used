@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <meta charset="UTF-8" >
+        <meta name="viewport" content="width=devvice-width, initial-scale=1.0" >
+        <style>
+        body {
+            background-color: whitesmoke;
+        }
+        
+         .container {
+             background-color: white;
+             border: 0.01px solid #F8F8F8;
+             box-shadow: 0 2px 4px rgb(0, 0, 0, 0.2);
+             border-radius: 20px;
+             height: 160px;
+             width: 500px;
+             marign-right: 200px;
+             margint-left: 100px:;
+             margin-top: 200px;
+             padding: 0;
+         }
+        
+        
+        
+         div:nth-child(2), img {
+            height: 160px;
+            margin-left: 380px;
+            border-radius: 20px;
+            border-radius: 0 20px 20px 0;
+            margin-bottom: 0px;
+            margin-top: -72px;
+            overflow: hidden;
+            object-fit: cover;
+         }
+         
+         p {
+             margin-left: 15px;
+             margin-top: -40px;
+             font-size: 1.3rem;
+             font-family: impact, sans-serif;
+         }
+         
+         h2 {
+             margin: 20px;
+             font-size: 20px;
+             font-family: impact, sans-serif;
+         }
+         
+         h2::first-letter {
+             font-size: 1.7rem;
+             color: burlywood;
+         }
+
+         .container:hover {
+             border: 1px solid blue;
+             cursor: pointer;
+         }
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>KIDS + MAC AND CHEESE</h2>
+            <img src="https://res.cloudinary.com/emaginepos/image/upload/c_fit,h_338,q_90,r_0,w_600/v1601127029/menu/prod/5f3d3ce6fe17670007a1c96e/zovmfx3wxzdvbkj1bvv3kscchy_1601127023823.jpg" alt="mac and chees" />
+            <p>$9.00</p>
+        </div>
+    </body>
+</html>
