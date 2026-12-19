@@ -1,0 +1,140 @@
+
+    <head>
+        <meta charset="UTF-8" >
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Kenia&display=swap" rel="stylesheet">
+        <title>Gta 6-Why is Florida Goated in 2026</title>
+        <style>
+         body {
+             background-image: url('https://images.unsplash.com/photo-1561571994-3c61c554181a?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+             background-size: cover;
+             background-position: center;
+             background-attachment: scroll;
+             min-height: 100px;
+             
+         }
+         
+         .h1-1 {
+             font-family: "Kenia", sans-serif;
+             margin: 0;
+             font-size: 3.5rem;
+             text-align: center;
+             color: #FDCF53;
+         }
+         
+         .h1-2 {
+             font-family: "Kenia", sans-serif;
+             margin: 0;
+             font-size: 3.5rem;
+             text-align: center;
+             color: #53F2FD;
+         }
+         
+         .card-me {
+             margin-top: 20px;
+             padding-right: 50px;
+             border: 2px solid #FDCF53;
+             border-radius: 5px;
+             background-color: white;
+             margin-bottom: 0;
+       
+         }
+         
+         .card-me:hover {
+            background-color: #FD5364;
+            box-shaddow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transform: scale(1.01);
+            transition: transform 5s, background-color 3s ease;
+            cursor: pointer;
+         }
+         
+         img {
+            margin-bottom: 10px;
+            width: 265px;
+            height: 35.9vh;
+            border: 9px double #FD539D;
+            border-radius: 30px;
+            float: left;
+            margin-right: 15px;
+            transform: scale(1.01);
+         }
+         
+         .text-1 {
+             color: whitesmoke;
+             text-align: right;
+             font-family: impact, sans-serif;
+             font-size: 1.2rem;
+             margin: 0;
+             margin-left: 5px;
+         }
+         
+         .hr-1 {
+             border: 3px solid #FDCF53;
+             margin: 20px;
+         }
+         
+         .info-me {
+             background-color: #FDB353;
+             border: 2px solid #FD9753;
+             border-radius: 30px;
+             margin-top: 20px;
+             font-family: "kenia", sans-serif;
+         }
+         
+         a {
+             color: #5E53FD;
+         }
+         
+         a:hover {
+             color: #53FD5E;
+         }
+         
+         .hr-2 {
+             border: 3px solid #6AC2EB;
+             margin: 20px;
+         }
+         
+         .text-1::first-letter {
+             font-size: 2rem;
+             color: white;
+         }
+         
+         .info-me:hover {
+             background-color: white;
+             transform: scale(1.01);
+             transition: transform 0.5s, background-color 1s ease;
+         }
+         
+         .h1-1, h1-2:hover {
+             transform: scale(1.01), background-color 5s ease;
+         }
+        </style>
+    </head>
+    <body>
+       
+        <main>
+        <div class="card-me">
+            <hr class="hr-1">
+            <h1 class="h1-1">Why is</h1><h1 class="h1-2">Florida Goated in 2026</h1>
+        
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0xfIAQ5yrPDyJlCrqcFmNIQ6zSl9Wf5921TrYFwD2yTqKI_t0hknWdshj:https://gdm-universal-media.b-cdn.net/gfinityesports/8ec6eecc-gta-6-lock-and-load.webp%3Fwidth%3D498&s=10" alt="gta 6 characters car sunset" />
+            
+            <p class="text-1">
+              Florida has become the undisputed center of internet and pop culture in late 2026 largely because the November 19, 2026 launch of Grand Theft Auto VI turned the entire state into a massive real-world and virtual playground
+            </p>
+            <p class="text-1">
+                At the center of the hype is the November launch of Grand Theft Auto VI, which set the record-breaking blockbuster in the Florida-inspired state of Leonida and Vice City, turning real-life South Florida streets, wildlife, and chaotic "Florida Man" energy into an instant viral tourism phenomenon. Even real-world sports leaned into the crossover, with the Miami Heat rocking Vice City-themed uniforms inspired by the game. Beyond gaming, Miami served as a major host city for seven matches of the 2026 FIFA World Cup at Hard Rock Stadium, alongside annual spectacle events like the Formula 1 Miami Grand Prix and Ultra Music Festival. Throw in major 2026 Miami-set releases like Netflix's The Rip and Rolling Loud: The Movie, and the Sunshine State essentially became the main character of the year.
+            </p>
+            
+            <hr class="hr-2">
+        </div>
+        </main>
+        <footer>
+        <div class="info-me">
+            <h2 style="color: #FD539D">Hit me up on GitHub At: <a href="https://github.com/jeffersoncodeDEV" style="font-family: sans-serif">jeffersoncodeDEV</a></h2>
+        </div>
+       </footer>
+    </body>
+</html>
